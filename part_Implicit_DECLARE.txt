@@ -1,0 +1,6 @@
+BEGIN
+insert into product (pid, pname, price) values (3, 'Speaker', 15000.00);
+
+DBMS_OUTPUT.PUT_LINE('Rows inserted: ' || SQL%ROWCOUNT);
+END;
+/
